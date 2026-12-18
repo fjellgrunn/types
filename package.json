@@ -1,7 +1,7 @@
 {
   "name": "@fjell/types",
   "description": "Core Types and Interfaces for Fjell",
-  "version": "4.4.10",
+  "version": "4.4.11",
   "keywords": [
     "types",
     "fjell",
@@ -42,6 +42,13 @@
       "default": "./dist/Coordinate.js"
     }
   },
+  "files": [
+    "dist",
+    "guide",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "type": "module",
   "scripts": {
     "lint": "eslint . --ext .ts --fix",
@@ -52,20 +59,19 @@
     "precommit": "npm run clean && npm run lint && npm run build && npm run test",
     "prepublishOnly": "npm run clean && npm run build"
   },
-  "dependencies": {},
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",
     "@eslint/js": "^9.39.4",
-    "@fjell/common-config": "^1.1.38",
+    "@fjell/common-config": "^1.1.41",
     "@tsconfig/recommended": "^1.0.13",
     "@typescript-eslint/eslint-plugin": "^8.63.0",
     "@typescript-eslint/parser": "^8.63.0",
-    "@vitest/coverage-v8": "4.1.10",
+    "@vitest/coverage-v8": "4.1.12",
     "concurrently": "^9.2.3",
     "esbuild": "0.28.1",
     "eslint": "^9.39.4",
     "typescript": "^5.9.3",
-    "vitest": "4.1.10"
+    "vitest": "4.1.12"
   },
   "repository": {
     "type": "git",
