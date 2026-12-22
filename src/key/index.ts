@@ -1,6 +1,6 @@
-export * from './UUID';
-export * from './Location';
-export * from './Primary';
-export * from './Composite';
-export * from './Arrays';
+export * from './UUID.js';
+export * from './Location.js';
+export * from './Primary.js';
+export * from './Composite.js';
+export * from './Arrays.js';
 

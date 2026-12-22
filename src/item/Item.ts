@@ -1,6 +1,6 @@
-import type { ComKey, PriKey } from '../key';
-import type { Evented, ManagedEvents } from './Events';
-import type { Aggregation, Reference } from './References';
+import type { ComKey, PriKey } from '../key/index.js';
+import type { Evented, ManagedEvents } from './Events.js';
+import type { Aggregation, Reference } from './References.js';
 
 export type Identified<S extends string,
   L1 extends string = never,

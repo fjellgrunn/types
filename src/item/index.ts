@@ -1,5 +1,5 @@
-export * from './Item';
-export * from './Events';
-export * from './References';
-export * from './Properties';
+export * from './Item.js';
+export * from './Events.js';
+export * from './References.js';
+export * from './Properties.js';
 

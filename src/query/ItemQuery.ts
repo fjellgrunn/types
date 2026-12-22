@@ -1,4 +1,4 @@
-import { References } from '../item';
+import { References } from '../item/index.js';
 
 export type QueryParams = Record<string, string | number | boolean | Date>;
 

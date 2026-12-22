@@ -1,1 +1,1 @@
-export * from './ItemQuery';
+export * from './ItemQuery.js';

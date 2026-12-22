@@ -1,5 +1,5 @@
-import type { UUID } from './UUID';
-import type { LocKeyArray } from './Location';
+import type { UUID } from './UUID.js';
+import type { LocKeyArray } from './Location.js';
 
 export interface ComKey<
   S extends string,

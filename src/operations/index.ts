@@ -1,6 +1,6 @@
-export * from './Operations';
-export * from './primary';
-export * from './contained';
-export * from './specialized';
-export * from './methods';
+export * from './Operations.js';
+export * from './primary.js';
+export * from './contained.js';
+export * from './specialized.js';
+export * from './methods.js';
 

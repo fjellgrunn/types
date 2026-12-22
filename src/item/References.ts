@@ -1,5 +1,5 @@
-import type { ComKey, PriKey } from '../key';
-import type { Item } from './Item';
+import type { ComKey, PriKey } from '../key/index.js';
+import type { Item } from './Item.js';
 
 /**
  * Reference type that flattens item properties directly onto the reference object.
