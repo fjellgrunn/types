@@ -1,5 +1,5 @@
-import { PriKey } from './Primary';
-import { ComKey } from './Composite';
+import { PriKey } from './Primary.js';
+import { ComKey } from './Composite.js';
 
 export type ItemKey<
   S extends string,

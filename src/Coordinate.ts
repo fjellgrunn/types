@@ -1,4 +1,4 @@
-import type { ItemTypeArray } from "./key";
+import type { ItemTypeArray } from "./key/index.js";
 
 export interface Coordinate<
   S extends string,

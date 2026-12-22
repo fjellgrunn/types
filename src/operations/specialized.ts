@@ -1,7 +1,7 @@
-import { Item } from "../item";
-import { ComKey, LocKeyArray, PriKey } from "../key";
-import { ItemQuery } from "../query/ItemQuery";
-import { AffectedKeys, OperationParams } from "./Operations";
+import { Item } from "../item/index.js";
+import { ComKey, LocKeyArray, PriKey } from "../key/index.js";
+import { ItemQuery } from "../query/ItemQuery.js";
+import { AffectedKeys, OperationParams } from "./Operations.js";
 
 /**
  * Specialized Operations Interfaces

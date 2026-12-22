@@ -1,4 +1,4 @@
-import type { UUID } from './UUID';
+import type { UUID } from './UUID.js';
 
 export interface LocKey<
   L extends string

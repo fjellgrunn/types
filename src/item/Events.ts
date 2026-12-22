@@ -1,5 +1,5 @@
-import type { ComKey, PriKey } from '../key';
-import type { Item } from './Item';
+import type { ComKey, PriKey } from '../key/index.js';
+import type { Item } from './Item.js';
 
 /**
  * This is a generic item event, and it's designed to make sure we have the ability to define not just

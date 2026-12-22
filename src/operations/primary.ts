@@ -1,7 +1,7 @@
-import { Item } from "../item";
-import { PriKey } from "../key";
-import { ItemQuery } from "../query/ItemQuery";
-import { AffectedKeys, AllOperationResult, AllOptions, CreateOptions, FindOperationResult, FindOptions, OperationParams, Operations } from "./Operations";
+import { Item } from "../item/index.js";
+import { PriKey } from "../key/index.js";
+import { ItemQuery } from "../query/ItemQuery.js";
+import { AffectedKeys, AllOperationResult, AllOptions, CreateOptions, FindOperationResult, FindOptions, OperationParams, Operations } from "./Operations.js";
 
 /**
  * Primary Operations interface - specialized for primary (top-level) items only.

@@ -1,7 +1,7 @@
-import { Item } from "../item";
-import { ComKey, LocKeyArray } from "../key";
-import { ItemQuery } from "../query/ItemQuery";
-import { AffectedKeys, AllOperationResult, AllOptions, CreateOptions, FindOperationResult, FindOptions, OperationParams, Operations } from "./Operations";
+import { Item } from "../item/index.js";
+import { ComKey, LocKeyArray } from "../key/index.js";
+import { ItemQuery } from "../query/ItemQuery.js";
+import { AffectedKeys, AllOperationResult, AllOptions, CreateOptions, FindOperationResult, FindOptions, OperationParams, Operations } from "./Operations.js";
 
 /**
  * Contained Operations interface - specialized for contained (hierarchical) items only.

@@ -1,4 +1,4 @@
-import type { UUID } from './UUID';
+import type { UUID } from './UUID.js';
 
 export interface PriKey<
   S extends string,
