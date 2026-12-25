@@ -6,6 +6,8 @@
 
 > Choose this when a record needs its parent to be identified. Test entry `0` in two accounts and keep the two keys distinct.
 
+**Working with a coding agent?** This branch carries 4.4.1. For [@fjell/types 5.0.1](https://github.com/fjellgrunn/types/blob/25e5acc7066c5515742688c3fb4fd65aa0fa864d/AGENTS.md), open the [contract](https://github.com/fjellgrunn/types/blob/25e5acc7066c5515742688c3fb4fd65aa0fa864d/FJELL_AGENT.json) and the [tested example](https://github.com/fjellgrunn/example-node/blob/e2e65a79e7de063ed90d258fa3e14faca21c11ce/examples/types.mts). [Choose the matching guide](AGENTS.md) before asking for a change. The example below uses 5.0.0.
+
 ## Which record owns number zero?
 
 **[@fjell/types@5.0.0](https://github.com/fjellgrunn/types/tree/33d0bcf046746e91f8fee864c3bb07fd0815b86b) · Node.js 22 + 24**
