@@ -1,7 +1,7 @@
 {
   "name": "@fjell/types",
   "description": "Core Types and Interfaces for Fjell",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "keywords": [
     "types",
     "fjell",
@@ -47,7 +47,10 @@
     "guide",
     "src",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "AGENTS.md",
+    "FJELL_AGENT.json",
+    "agent"
   ],
   "type": "module",
   "scripts": {
