@@ -1,32 +1,26 @@
-# Integration Guide
+# Connecting @fjell/types
 
-Guide for integrating `@fjell/types` into larger Fjell-based systems.
+Use the verified tag for reproduction. Recheck the version in `package.json` before applying this to a newer checkout.
 
-## Where It Fits
+## Where it fits
 
-Foundational Fjell type contracts for keys, items, queries, coordinates, and operations.
+Two registrations can share local ID 0 yet name different players. Key types preserve the kind and the nearest parent first. A type alone cannot check untrusted JSON or grant access.
 
-## Recommended Integration Pattern
+The [example](usage.md) makes one point observable. A player keeps a primary key across clubs. A registration has a composite key with the season first and the club second. Another team can reuse the same local number. The type guards distinguish shapes. Validation of incoming data and authority over the team belong to the application.
 
-- Use @fjell/types as the single source of truth for domain model interfaces
-- Prefer re-exporting these types from your app package instead of redefining local variants
-- Pin compatible versions of downstream Fjell libraries to avoid type drift
+## Two connections to consider
 
-## System Composition Checklist
+| Neighbor | How the application uses it |
+| --- | --- |
+| [@fjell/validation](https://getfjell.com/validation.html?language=typescript) | A well-typed fixture can still arrive over the wire with a missing owner. Validate the decoded key before a lookup. |
+| [@fjell/core](https://getfjell.com/core.html?language=typescript) | When matching two keys, specify whether 0 and "0" may identify the same record. |
 
-- Define package boundaries: schema/types, transport, operations, adapters, and UI.
-- Keep contracts stable by sharing @fjell/types interfaces where applicable.
-- Centralize retries/timeouts/logging around infrastructure-facing operations.
-- Validate inputs at API boundaries before invoking persistence or provider layers.
-- Add contract and integration tests for every generated workflow.
+These are design choices. The actual direct Fjell relationships in the [release manifest](https://github.com/fjellgrunn/types/blob/33d0bcf046746e91f8fee864c3bb07fd0815b86b/package.json) are listed below.
 
-## Cross-Library Pairings
+None.
 
-- Pair with @fjell/types for shared contracts.
-- Pair with @fjell/validation for input and schema checks.
-- Pair with @fjell/logging for observability in integration flows.
-- Pair with storage/router/provider packages based on your runtime architecture.
+## Try the boundary in your application
 
-## Integration Example Shape
+Compare registration 0 in the 2026 seasons of Harbor and Summit. Match neither by shirt nor by local ID alone.
 
-Use this package behind an application service layer that exposes stable domain methods. Generated code should call those service methods, not raw infrastructure primitives, unless your architecture intentionally keeps infrastructure at the edge.
+Check an outcome and its side effects separately. Keep the authorization decision with the application. [Read the related chapters](https://getfjell.com/books.html#route-identity) or [run the focused checks](playbooks.md).

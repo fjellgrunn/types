@@ -1,31 +1,24 @@
-# @fjell/types - Agentic Guide
+# @fjell/types in a team roster
 
-## Purpose
+[@fjell/types@5.0.0](https://www.npmjs.com/package/@fjell/types/v/5.0.0) · [source v5.0.0](https://github.com/fjellgrunn/types/tree/33d0bcf046746e91f8fee864c3bb07fd0815b86b) · [field guide](https://getfjell.com/types.html?language=typescript)
 
-Foundational Fjell type contracts for keys, items, queries, coordinates, and operations.
+Use the verified tag for reproduction. Recheck the version in `package.json` before applying this to a newer checkout.
 
-This guide is optimized for AI-assisted code generation and integration workflows.
+## Which record owns number zero?
 
-## Documentation
+A player keeps a primary key across clubs. A registration has a composite key with the season first and the club second. Another team can reuse the same local number.
 
-- **[Usage Guide](./usage.md)** - API-oriented usage patterns and model-safe examples
-- **[Integration Guide](./integration.md)** - Architecture placement, composition rules, and implementation guidance
+| Decision | Criterion |
+| --- | --- |
+| Choose this library | Two registrations can share local ID 0 yet name different players. Key types preserve the kind and the nearest parent first. |
+| Keep it simpler | Keep a plain ID when there is one collection and no distinction between an owner and a reference. |
+| Responsibility of the caller | A type alone cannot check untrusted JSON or grant access. |
 
-## Key Capabilities
+## Choose a starting point
 
-- Defines canonical key and item interfaces used across all Fjell packages
-- Provides coordinate and query typing primitives for provider and library layers
-- Keeps cross-package API signatures compatible through shared contracts
+- [Run one program](usage.md) from a clean consumer. Expected result — Player mira has registration 0 in Harbor’s 2026 season.
+- [Trace the interfaces](integration.md) to see what belongs in the surrounding application.
+- [Check the source and plan a failure case](playbooks.md) against the verified release.
+- [Read the field books](https://getfjell.com/books.html#route-identity) · Should this be an Item, a PItem or a CItem?
 
-## Installation
-
-```bash
-npm install @fjell/types
-```
-
-## Public API Highlights
-
-- `PriKey`, `ComKey`, and related key structures from key exports
-- `Item` and item-shape contracts from item exports
-- `Coordinate` typing helpers from Coordinate exports
-- `Query` and operations type definitions for data access flows
+[Decision data](https://getfjell.com/agents/types.json) · [All sixteen exercises](https://github.com/fjellgrunn/example-node/blob/a67a9797ed28874a4d0cb6c7c2512ea2673ae076/recipes.json)
