@@ -6,6 +6,18 @@
 
 > Choose this when a record needs its parent to be identified. Test entry `0` in two accounts and keep the two keys distinct.
 
+## Which record owns number zero?
+
+**[@fjell/types@5.0.0](https://github.com/fjellgrunn/types/tree/33d0bcf046746e91f8fee864c3bb07fd0815b86b) · Node.js 22 + 24**
+
+Player mira has registration 0 in Harbor’s 2026 season.
+
+[Run the example](guide/usage.md) · [View source](https://github.com/fjellgrunn/example-node/blob/a67a9797ed28874a4d0cb6c7c2512ea2673ae076/examples/types.mts) · [Agent playbook](guide/playbooks.md) · [When to use it](guide/index.md)
+
+The type guards distinguish shapes. Validation of incoming data and authority over the team belong to the application.
+
+> At verification, this branch carried 4.4.1. Use the linked tag to reproduce @fjell/types@5.0.0.
+
 Core types and interfaces for the Fjell ecosystem. This package contains pure type definitions with zero runtime dependencies.
 
 ## Installation
