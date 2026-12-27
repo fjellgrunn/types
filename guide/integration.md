@@ -1,26 +1,29 @@
-# Connecting @fjell/types
+# @fjell/types · Integration
 
-**Branch differs.** At the time of this check `master` carried `4.4.1`. Run the example against the release below. Recheck exports and tests before changing this branch.
+[npm 5.0.1](https://www.npmjs.com/package/@fjell/types/v/5.0.1) · [Release source](https://github.com/fjellgrunn/types/tree/25e5acc7066c5515742688c3fb4fd65aa0fa864d) · [Manifest](https://github.com/fjellgrunn/types/blob/25e5acc7066c5515742688c3fb4fd65aa0fa864d/package.json)
 
-## Where it fits
+This branch contains `4.4.1`. The example installs **5.0.1** in a new directory. Use the release source above when inspecting its implementation.
 
-Two registrations can share local ID 0 yet name different players. Key types preserve the kind and the nearest parent first. A type alone cannot check untrusted JSON or grant access.
+## Represent records and keys
 
-The [example](usage.md) makes one point observable. A player keeps a primary key across clubs. A registration has a composite key with the season first and the club second. Another team can reuse the same local number. The type guards distinguish shapes. Validation of incoming data and authority over the team belong to the application.
+Use PriKey for a record identified by kind and ID. For a child record, use ComKey and include the ordered locations of all its parents. An independent reference stays outside the key.
 
-## Two connections to consider
-
-| Neighbor | How the application uses it |
+| API | Use |
 | --- | --- |
-| [@fjell/validation](https://getfjell.com/validation.html?language=typescript) | A well-typed fixture can still arrive over the wire with a missing owner. Validate the decoded key before a lookup. |
-| [@fjell/core](https://getfjell.com/core.html?language=typescript) | When matching two keys, specify whether 0 and "0" may identify the same record. |
+| `Item` | Describe the record returned by an operation. Keep its key and data together. |
+| `PriKey`, `ComKey` | Represent a primary identity or a contained identity with its locations. |
+| `isPriKey`, `isComKey` | Narrow a value by key shape before applying domain validation. |
 
-These are design choices. The actual direct Fjell relationships in the [release manifest](https://github.com/fjellgrunn/types/blob/33d0bcf046746e91f8fee864c3bb07fd0815b86b/package.json) are listed below.
+The TypeScript compiler cannot validate data that arrived over HTTP. Parse the ID types and validate ancestor order before using a key.
 
-None.
+## Direct dependencies
 
-## Try the boundary in your application
+The [release manifest](https://github.com/fjellgrunn/types/blob/25e5acc7066c5515742688c3fb4fd65aa0fa864d/package.json) has no direct Fjell runtime dependencies.
 
-Compare registration 0 in the 2026 seasons of Harbor and Summit. Match neither by shirt nor by local ID alone.
+## Related APIs
 
-Check an outcome and its side effects separately. Keep the authorization decision with the application. [Read the related chapters](https://getfjell.com/books.html#route-identity) or [run the focused checks](playbooks.md).
+- [Validate the full key before a lookup](https://getfjell.com/validation.html?language=typescript)
+- [Key equality and store behavior](https://getfjell.com/core.html?language=typescript)
+- [Selection and access checks](https://getfjell.com/graph.html?language=typescript)
+
+[Run the example](usage.md) · [Verify the result](playbooks.md)
